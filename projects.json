@@ -945,6 +945,12 @@
       "description": "Detects speech in live audio and recordings: Silero VAD as an npm package for browsers and Node, with a native library for servers."
     },
     {
+      "name": "blood-wayland",
+      "category": "Libraries",
+      "url": "https://github.com/Levi1Queda/blood-wayland",
+      "description": "Generates typed Wayland client and server bindings from protocol XML and links directly to the system libwayland libraries."
+    },
+    {
       "name": "blood-wayland-shm",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-wayland-shm",
